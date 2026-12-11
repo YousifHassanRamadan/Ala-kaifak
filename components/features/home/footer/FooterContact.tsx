@@ -48,7 +48,9 @@ export function FooterContact() {
                 aria-hidden="true"
               />
 
-              <span>{phone.number}</span>
+              <bdi dir="ltr" className="text-left">
+                {phone.number}
+              </bdi>
             </a>
           ))}
         </div>
