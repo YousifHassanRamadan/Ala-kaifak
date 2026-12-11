@@ -7,7 +7,7 @@ import { InsideMoveGallery } from "./InsideMoveGallery";
 export function InsideMoveSection() {
   const { t } = useTranslation();
   return (
-    <section className="bg-surface-muted py-20 sm:py-24">
+    <section id="inside-move" className="bg-surface-muted py-20 sm:py-24">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="mx-auto max-w-3xl text-center">
@@ -20,7 +20,6 @@ export function InsideMoveSection() {
           </h2>
 
           <p className="mt-4 text-base text-muted-foreground">
-            {t("insideMove.description")}
             {t("insideMove.description")}
           </p>
         </div>

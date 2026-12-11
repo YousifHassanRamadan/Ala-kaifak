@@ -24,11 +24,9 @@ export function HeroContent() {
           lg:tracking-[-2.5px]
         "
       >
-        {t("hero.titleLine1")}
+        <span>{t("hero.titleLine1")} {t("hero.titleLine2")}</span>
         <br />
-        {t("hero.titleLine2")}
-        <br />
-        <span className="text-blue-800/90">{t("hero.titleHighlight")}</span>
+        <span className="hero-title-highlight text-blue-800/90">{t("hero.titleHighlight")}</span>
       </h1>
 
       <p

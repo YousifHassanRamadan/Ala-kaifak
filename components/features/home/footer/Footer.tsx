@@ -7,7 +7,6 @@ import { FooterServices } from "./FooterServices";
 export function Footer() {
   return (
     <footer
-      id="contact"
       className="
         bg-brand-navy
         text-white

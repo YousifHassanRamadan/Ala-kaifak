@@ -60,5 +60,6 @@ export const stats = [
   {
     value: "5-Star",
     key: "customerExperience",
+    valueKey: "whyChooseUs.stats.values.customerExperience",
   },
 ];

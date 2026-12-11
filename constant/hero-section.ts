@@ -1,4 +1,4 @@
-import { Clock3, MapPin, ShieldCheck, Users } from "lucide-react";
+import { Clock3, MapPin, Users } from "lucide-react";
 
 export const heroFeatures = [
   {
@@ -8,10 +8,6 @@ export const heroFeatures = [
   {
     icon: Users,
     translationKey: "hero.features.professionalTeam",
-  },
-  {
-    icon: ShieldCheck,
-    translationKey: "hero.features.safeSecure",
   },
   {
     icon: MapPin,

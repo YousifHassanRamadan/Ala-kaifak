@@ -23,7 +23,7 @@ export function WhyChooseImage() {
         >
           <Image
             src={whyChooseUsImage}
-            alt="Professional movers loading furniture into a truck"
+            alt={t("whyChooseUs.imageAlt")}
             fill
             priority
             className="object-cover"
@@ -102,7 +102,7 @@ export function WhyChooseImage() {
             5000+
           </p>
 
-          <p className="mt-1 text-sm text-muted-foreground">Successful moves</p>
+          <p className="mt-1 text-sm text-muted-foreground">{t("whyChooseUs.successfulMoves")}</p>
         </div>
 
         {/* 10+ */}
@@ -121,7 +121,7 @@ export function WhyChooseImage() {
           </p>
 
           <p className="mt-1 text-sm font-medium text-primary-foreground/90">
-            Years in the UAE
+            {t("whyChooseUs.yearsInUae")}
           </p>
         </div>
       </div>

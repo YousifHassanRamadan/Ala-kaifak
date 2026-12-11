@@ -5,7 +5,7 @@ export function QuoteSection() {
   return (
     <section
       id="quote"
-      className="bg-background px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24"
+      className="quote-overlap relative z-20 bg-background px-4 pb-12 pt-0 sm:px-6 sm:pb-16 lg:px-8 lg:pb-20"
     >
       <div className="mx-auto max-w-7xl">
         <div
@@ -18,11 +18,8 @@ export function QuoteSection() {
             shadow-[0_20px_60px_rgba(16,38,75,0.10)]
           "
         >
-          <div className="grid lg:grid-cols-[0.82fr_1.18fr]">
-            {/* Left */}
+          <div className="quote-card-content">
             <QuoteInfo />
-
-            {/* Right */}
             <QuoteForm />
           </div>
         </div>

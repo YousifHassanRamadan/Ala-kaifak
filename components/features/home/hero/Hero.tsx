@@ -5,34 +5,13 @@ export function Hero() {
   return (
     <section
       id="home"
-      className="
-        relative
-        overflow-hidden
-        bg-surface-muted
-      "
+      className="hero-reference relative isolate overflow-hidden"
     >
-      <div
-        className="
-          mx-auto
-          grid
-          max-w-[1200px]
-          items-center
-          gap-12
-          px-5
-          py-16
-          sm:px-6
-          sm:py-20
-          lg:grid-cols-[1.05fr_0.95fr]
-          lg:gap-16
-          lg:px-6
-          lg:py-[68px]
-        "
-      >
-        {/* Content */}
-        <HeroContent />
-
-        {/* Visual */}
-        <HeroImage />
+      <HeroImage />
+      <div className="hero-content-wrap relative z-10 mx-auto flex min-h-[545px] max-w-[1320px] items-center px-5 py-10 sm:px-8 sm:py-12 lg:px-10">
+        <div className="hero-copy max-w-[650px]">
+          <HeroContent />
+        </div>
       </div>
     </section>
   );

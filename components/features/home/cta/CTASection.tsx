@@ -1,4 +1,3 @@
-import { CTA_CONTENT } from "@/constant/cta";
 import { CTAActions } from "./CTAActions";
 import { CTABackground } from "./CTABackground";
 import { CTAContent } from "./CTAContent";

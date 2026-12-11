@@ -1,8 +1,12 @@
+"use client";
+
 import { MessageCircle } from "lucide-react";
+import { useTranslation } from "react-i18next";
 
 const whatsappNumber = "971508199942";
 
 export function WhatsAppButton() {
+  const { t } = useTranslation();
   const whatsappUrl = `https://wa.me/${whatsappNumber}`;
 
   return (
@@ -10,7 +14,7 @@ export function WhatsAppButton() {
       href={whatsappUrl}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="Chat with us on WhatsApp"
+      aria-label={t("header.actions.whatsappSr")}
       className="
     fixed
     bottom-24

@@ -1,7 +1,6 @@
 "use client";
 
-import Link from "next/link";
-import { Phone, Truck, X, Menu, MessageCircle } from "lucide-react";
+import { Phone, Menu, MessageCircle } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import {
@@ -18,11 +17,11 @@ import logo from "@/assets/alakeifak-logo.png";
 import Image from "next/image";
 import { useState } from "react";
 import { LanguageSwitcher } from "../features/language-switcher/language-switcher";
+import { ThemeSwitcher } from "../features/theme-switcher/ThemeSwitcher";
 import { useTranslation } from "react-i18next";
 
-const phoneNumber = "+971 508 199 942";
-
 const hotLine = "+971 509 100 787";
+const phoneNumber = "+971 508 199 942";
 
 export function Header() {
   const { t, i18n } = useTranslation();
@@ -33,8 +32,15 @@ export function Header() {
 
   return (
     <>
-      <header className="sticky top-0 z-50 w-full border-b bg-white">
-        <div className="mx-auto flex h-[88px] max-w-[1200px] items-center justify-between px-5 lg:px-6">
+      <header className="site-header sticky top-0 z-50 w-full border-b bg-white/95 backdrop-blur-xl">
+        <div className="header-promise hidden md:block">
+          <div className="mx-auto flex max-w-[1320px] items-center justify-center gap-8 px-8 py-2 text-[11px] font-semibold sm:gap-12">
+            <span>{t("hero.features.service24")}</span>
+            <span>{t("hero.features.professionalTeam")}</span>
+            <span>{t("hero.features.uaeCoverage")}</span>
+          </div>
+        </div>
+        <div className="mx-auto flex h-[76px] max-w-[1320px] items-center justify-between px-5 lg:px-8">
           {/* Logo */}
           <ScrollToSection
             targetId="home"
@@ -42,16 +48,16 @@ export function Header() {
           >
             <Image
               src={logo}
-              alt="Ala Kaifak Furniture Movers"
+              alt={t("header.brand.alt")}
               priority
               className="h-auto w-[80px] rounded-xl object-contain sm:w-[100px]"
             />
 
-            <span className="uppercase">{t("header.brand.name")}</span>
+            <span className="brand-wordmark uppercase">{t("header.brand.name")}</span>
           </ScrollToSection>
 
           {/* Desktop Navigation */}
-          <nav className="hidden items-center gap-7 lg:flex">
+          <nav className="hidden items-center gap-4 min-[1200px]:flex 2xl:gap-6">
             {navItems.map((item, i) => (
               <ScrollToSection
                 key={i}
@@ -80,61 +86,40 @@ export function Header() {
           </nav>
 
           {/* Desktop Right Side */}
-          <div className="hidden items-center gap-5 lg:flex">
+          <div className="header-actions flex items-center gap-2 sm:gap-3">
             <a
               href={`tel:${phoneNumber.replace(/\s/g, "")}`}
               dir="ltr"
-              className="flex items-center gap-2 whitespace-nowrap text-[15px] font-semibold text-brand-navy"
+              className="hidden items-center gap-2 whitespace-nowrap text-sm font-semibold min-[1200px]:flex"
             >
-              <Phone
-                className="h-[18px] w-[18px] text-[#F79000]"
-                strokeWidth={2}
-              />
-
+              <Phone className="h-[17px] w-[17px] text-primary" strokeWidth={2} />
               {phoneNumber}
             </a>
-
             <LanguageSwitcher />
+            <ThemeSwitcher />
+            <Button asChild className="header-quote hidden h-11 rounded-xl px-5 font-bold sm:inline-flex">
+              <ScrollToSection targetId="quote">{t("common.getFreeQuote")}</ScrollToSection>
+            </Button>
           </div>
 
           {/* Mobile Controls */}
-          <div className="flex items-center gap-2 lg:hidden">
-            {/* Phone */}
-            <Button
-              asChild
-              size="icon"
-              variant="outline"
-              className="
-                h-11
-                w-11
-                rounded-[13px]
-                border-[#DCE2EA]
-                bg-white
-                text-brand-navy
-                shadow-sm
-              "
-            >
-              <a href={`tel:${phoneNumber.replace(/\s/g, "")}`} dir="ltr">
-                <Phone className="h-[19px] w-[19px]" />
-              </a>
-            </Button>
-
+          <div className="flex items-center gap-2 min-[1200px]:hidden">
             {/* Mobile Menu */}
             <Sheet open={open} onOpenChange={setOpen}>
               <SheetTrigger asChild>
                 <Button
                   size="icon"
-                  className="
+                  className="header-menu-button
                     h-11
                     w-11
                     rounded-[13px]
-                    bg-brand-navy
-                    text-white
-                    hover:bg-brand-navy/90
+                    bg-white
+                    text-brand-navy
+                    hover:bg-primary
                   "
                 >
                   <Menu className="h-5 w-5" />
-                  <span className="sr-only">Open menu</span>
+                  <span className="sr-only">{t("header.actions.openMenu")}</span>
                 </Button>
               </SheetTrigger>
 
@@ -173,7 +158,7 @@ export function Header() {
                       >
                         <Image
                           src={logo}
-                          alt="Ala Kaifak Furniture Movers"
+                          alt={t("header.brand.alt")}
                           priority
                           className="h-auto w-[80px] rounded-xl object-contain sm:w-[90px]"
                         />
@@ -186,6 +171,7 @@ export function Header() {
 
                     {/* Language Switcher */}
                     <LanguageSwitcher />
+                    <ThemeSwitcher compact />
                   </div>
                 </SheetHeader>
 
@@ -198,6 +184,7 @@ export function Header() {
                         targetId={item.href}
                         className={`
                           flex
+                          w-full
                           border-b
                           border-border
                           py-[19px]
@@ -227,10 +214,10 @@ export function Header() {
                       h-[52px]
                       w-full
                       rounded-[13px]
-                      bg-[#F79000]
+                      bg-primary
                       text-[16px]
                       font-semibold
-                      text-black
+                      text-primary-foreground
                       shadow-[0_8px_20px_rgba(247,144,0,0.2)]
                       hover:bg-brand-orange-dark
                     "
@@ -265,7 +252,7 @@ export function Header() {
           px-4
           py-3
           backdrop-blur
-          lg:hidden
+          md:hidden
         "
       >
         {/* Call */}
@@ -286,7 +273,7 @@ export function Header() {
         >
           <a href={`tel:${hotLine.replace(/\s/g, "")}`} dir="ltr">
             <Phone className="h-5 w-5" />
-            <span className="sr-only">Call us</span>
+            <span className="sr-only">{t("header.actions.callUsSr")}</span>
           </a>
         </Button>
 
@@ -312,7 +299,7 @@ export function Header() {
             rel="noopener noreferrer"
           >
             <MessageCircle className="h-5 w-5" />
-            <span className="sr-only">WhatsApp</span>
+            <span className="sr-only">{t("header.actions.whatsappSr")}</span>
           </a>
         </Button>
 
@@ -323,10 +310,10 @@ export function Header() {
             h-12
             flex-1
             rounded-[12px]
-            bg-[#F79000]
+            bg-primary
             text-[15px]
             font-semibold
-            text-black
+            text-primary-foreground
             shadow-[0_7px_18px_rgba(247,144,0,0.25)]
             hover:bg-[#e98500]
           "

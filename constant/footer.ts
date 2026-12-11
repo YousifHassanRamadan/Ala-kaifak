@@ -70,7 +70,7 @@ export const FOOTER_CONTENT = {
     email: "info@alakaifakmover.com",
     emailHref: "mailto:info@alakaifakmover.com",
 
-    locations: ["Abu Dhabi", "Dubai"],
+    locations: ["footer.contact.locations.abuDhabi", "footer.contact.locations.dubai"],
     country: "footer.contact.country",
   },
 

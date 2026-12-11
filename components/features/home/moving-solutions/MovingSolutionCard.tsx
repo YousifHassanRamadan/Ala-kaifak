@@ -1,6 +1,5 @@
 import { ArrowRight, Check } from "lucide-react";
 
-import { Button } from "@/components/ui/button";
 import { ScrollToSection } from "../../scroll-to-section/scroll-to-section";
 
 interface MovingSolutionCardProps {

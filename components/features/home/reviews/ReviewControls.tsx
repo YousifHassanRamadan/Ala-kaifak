@@ -8,7 +8,6 @@ interface ReviewControlsProps {
   totalPages: number;
   onPrevious: () => void;
   onNext: () => void;
-  onPageChange: (page: number) => void;
 }
 
 export function ReviewControls({
@@ -16,7 +15,6 @@ export function ReviewControls({
   totalPages,
   onPrevious,
   onNext,
-  onPageChange,
 }: ReviewControlsProps) {
   const { t, i18n } = useTranslation();
 

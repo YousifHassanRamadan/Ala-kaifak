@@ -3,15 +3,18 @@
     "nav": {
       "home": "Home",
       "services": "Services",
+      "work": "Our Work",
       "whyChooseUs": "Why Choose Us",
       "howItWorks": "How It Works",
       "reviews": "Reviews",
+      "faq": "FAQs",
       "contact": "Contact"
     },
     "actions": {
       "getFreeQuote": "Get a Free Quote",
       "callUs": "Call Us",
       "openMenu": "Open menu",
+      "closeMenu": "Close menu",
       "callUsSr": "Call us",
       "whatsappSr": "WhatsApp"
     },
@@ -21,6 +24,7 @@
     }
   },
   "hero": {
+    "imageAlt": "Professional movers carefully relocating household furniture",
     "titleLine1": "Moving Made",
     "titleLine2": "Simple.",
     "titleHighlight": "We Move. You Relax.",
@@ -144,9 +148,11 @@
       }
     },
 
-    "learnMore": "Learn More"
+    "learnMore": "Learn More",
+    "specialtyTitle": "Need a specific service?"
   },
   "whyChooseUs": {
+    "imageAlt": "Professional movers loading furniture into a moving truck",
     "successfulMoves": "Successful moves",
     "yearsInUae": "Years in the UAE",
     "eyebrow": "About Ala Kaifak",
@@ -168,7 +174,8 @@
       "yearsExperience": "Years Experience",
       "movesCompleted": "Moves Completed",
       "support": "Support",
-      "customerExperience": "Customer Experience"
+      "customerExperience": "Customer Experience",
+      "values": { "customerExperience": "5-Star" }
     }
   },
   "howItWorks": {
@@ -239,6 +246,7 @@
     }
   },
   "reviews": {
+    "rating": "{{rating}} out of 5 stars",
     "eyebrow": "Reviews",
     "title": "What Our Customers Say",
     "description": "Families, expats and businesses across the UAE trust us with their move.",
@@ -405,6 +413,10 @@
 
     "contact": {
       "title": "CONTACT",
+      "locations": {
+        "abuDhabi": "Abu Dhabi",
+        "dubai": "Dubai"
+      },
       "country": "United Arab Emirates"
     },
 
@@ -416,7 +428,11 @@
   },
   "common": {
     "getFreeQuote": "Get a Free Quote",
-    "brandName": "Ala Kaifak"
+    "brandName": "Ala Kaifak",
+    "theme": {
+      "switchToDark": "Switch to dark mode",
+      "switchToLight": "Switch to light mode"
+    }
   },
   "clients": {
     "eyebrow": "Trusted Clients",

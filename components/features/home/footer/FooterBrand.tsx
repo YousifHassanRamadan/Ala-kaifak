@@ -20,7 +20,7 @@ export function FooterBrand() {
       >
         <Image
           src={footerLogo}
-          alt="Ala Kaifak Furniture Movers"
+          alt={t("header.brand.alt")}
           className="h-auto w-[100px] rounded-xl object-contain"
           priority
         />

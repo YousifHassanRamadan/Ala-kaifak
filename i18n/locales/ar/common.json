@@ -3,15 +3,18 @@
     "nav": {
       "home": "الرئيسية",
       "services": "خدماتنا",
+      "work": "أعمالنا",
       "whyChooseUs": "لماذا تختارنا؟",
       "howItWorks": "كيف نعمل؟",
       "reviews": "آراء العملاء",
+      "faq": "الأسئلة الشائعة",
       "contact": "اتصل بنا"
     },
     "actions": {
       "getFreeQuote": "احصل على عرض سعر مجاني",
       "callUs": "اتصل بنا",
       "openMenu": "فتح القائمة",
+      "closeMenu": "إغلاق القائمة",
       "callUsSr": "اتصل بنا",
       "whatsappSr": "واتساب"
     },
@@ -21,6 +24,7 @@
     }
   },
   "hero": {
+    "imageAlt": "فريق نقل محترف ينقل أثاث المنزل بعناية",
     "titleLine1": "النقل أصبح",
     "titleLine2": "بسيطًا.",
     "titleHighlight": "نحن ننقل. وأنت تسترخي.",
@@ -138,9 +142,11 @@
       }
     },
 
-    "learnMore": "اعرف المزيد"
+    "learnMore": "اعرف المزيد",
+    "specialtyTitle": "هل تحتاج خدمة محددة؟"
   },
   "whyChooseUs": {
+    "imageAlt": "فريق نقل محترف يحمّل الأثاث في شاحنة النقل",
     "successfulMoves": "عملية نقل ناجحة",
     "yearsInUae": "سنوات من الخبرة في الإمارات",
     "eyebrow": "عن على كيفك",
@@ -162,7 +168,8 @@
       "yearsExperience": "سنوات من الخبرة",
       "movesCompleted": "عملية نقل مكتملة",
       "support": "دعم على مدار الساعة",
-      "customerExperience": "تجربة عملاء 5 نجوم"
+      "customerExperience": "تجربة عملاء 5 نجوم",
+      "values": { "customerExperience": "5 نجوم" }
     }
   },
   "howItWorks": {
@@ -226,6 +233,7 @@
     }
   },
   "reviews": {
+    "rating": "{{rating}} من 5 نجوم",
     "eyebrow": "آراء العملاء",
     "title": "ماذا يقول عملاؤنا",
     "description": "العائلات والمغتربون والشركات في جميع أنحاء الإمارات يثقون بنا في عمليات النقل الخاصة بهم.",
@@ -350,6 +358,10 @@
 
     "contact": {
       "title": "تواصل معنا",
+      "locations": {
+        "abuDhabi": "أبوظبي",
+        "dubai": "دبي"
+      },
       "country": "الإمارات العربية المتحدة"
     },
 
@@ -361,7 +373,11 @@
   },
   "common": {
     "getFreeQuote": "احصل على عرض سعر مجاني",
-    "brandName": "عَ الكيفك"
+    "brandName": "عَ الكيفك",
+    "theme": {
+      "switchToDark": "التبديل إلى الوضع الداكن",
+      "switchToLight": "التبديل إلى الوضع الفاتح"
+    }
   },
   "clients": {
     "eyebrow": "عملاؤنا الموثوقون",

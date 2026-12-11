@@ -17,7 +17,9 @@ export function WhyChooseStats() {
             ${index === 3 ? "border-t sm:border-t-0" : ""}
           `}
         >
-          <p className="text-xl font-bold text-brand-navy">{stat.value}</p>
+          <p className="text-xl font-bold text-brand-navy">
+            {stat.valueKey ? t(stat.valueKey) : stat.value}
+          </p>
 
           <p className="mt-1 text-xs leading-4 text-muted-foreground">
             {t(`whyChooseUs.stats.${stat.key}`)}

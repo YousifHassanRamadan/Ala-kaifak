@@ -7,6 +7,7 @@ interface ScrollToSectionProps {
   children: ReactNode;
   className?: string;
   onClick?: () => void;
+  ariaLabel?: string;
 }
 
 export function ScrollToSection({
@@ -14,6 +15,7 @@ export function ScrollToSection({
   children,
   className,
   onClick,
+  ariaLabel,
 }: ScrollToSectionProps) {
   const handleClick = () => {
     document.getElementById(targetId)?.scrollIntoView({
@@ -25,7 +27,7 @@ export function ScrollToSection({
   };
 
   return (
-    <button type="button" onClick={handleClick} className={className}>
+    <button type="button" onClick={handleClick} className={className} aria-label={ariaLabel}>
       {children}
     </button>
   );

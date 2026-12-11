@@ -8,7 +8,6 @@ import { ReviewControls } from "./ReviewControls";
 import { reviews } from "@/constant/reviews";
 
 const DESKTOP_ITEMS_PER_PAGE = 3;
-const MOBILE_ITEMS_PER_PAGE = 1;
 
 export function ReviewsSection() {
   const [page, setPage] = useState(0);
@@ -106,7 +105,6 @@ export function ReviewsSection() {
               totalPages={totalPages}
               onPrevious={goToPrevious}
               onNext={goToNext}
-              onPageChange={goToPage}
             />
           </div>
         </div>
@@ -140,7 +138,6 @@ export function ReviewsSection() {
             onNext={() =>
               setPage((current) => Math.min(current + 1, reviews.length - 1))
             }
-            onPageChange={goToPage}
           />
         </div>
 

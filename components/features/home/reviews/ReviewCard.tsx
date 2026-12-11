@@ -40,7 +40,7 @@ export function ReviewCard({ review }: ReviewCardProps) {
 
       {/* Rating */}
       <div
-        aria-label={`${review.rating} out of 5 stars`}
+        aria-label={t("reviews.rating", { rating: review.rating })}
         className="mb-3 flex gap-0.5"
       >
         {Array.from({ length: 5 }).map((_, index) => (

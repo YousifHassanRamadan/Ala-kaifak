@@ -72,10 +72,10 @@ export function QuoteForm() {
   return (
     <form
       onSubmit={handleSubmit(onSubmit)}
-      className="px-6 py-8 sm:px-8 sm:py-10 lg:px-10 lg:py-11"
+      className="quote-form px-6 pb-7 pt-5 sm:px-8 sm:pb-9 lg:px-10"
     >
       {/* Inputs */}
-      <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
+      <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
         {quoteInputs.map((input) => (
           <div key={input.name} className="space-y-2">
             <Label htmlFor={input.name}>{t(input.label)}</Label>
@@ -97,7 +97,7 @@ export function QuoteForm() {
         ))}
 
         {/* Service */}
-        <div className="space-y-2 md:col-span-2 lg:col-span-3">
+        <div className="space-y-2 lg:col-span-2">
           <Label htmlFor="service">{t("quote.form.service.label")}</Label>
 
           <Controller
@@ -132,13 +132,14 @@ export function QuoteForm() {
       </div>
 
       {/* Submit */}
-      <div className="mt-6 flex flex-col gap-4 sm:flex-row sm:items-center">
+        <div className="mt-5 flex flex-col gap-3">
         <Button
           type="submit"
           size="lg"
           disabled={isSubmitting}
           className="
             h-14
+            w-full
             rounded-xl
             bg-primary
             px-8
@@ -154,8 +155,8 @@ export function QuoteForm() {
             : t("quote.form.submit.default")}
         </Button>
 
-        <div className="flex items-center gap-2 text-sm text-muted-foreground">
-          <ShieldCheck className="h-[18px] w-[18px] shrink-0 text-brand-blue" />
+        <div className="flex items-center justify-center gap-2 text-center text-xs text-muted-foreground sm:text-sm">
+          <ShieldCheck className="h-[16px] w-[16px] shrink-0 text-brand-blue" />
 
           <span>{t("quote.form.privacy")}</span>
         </div>

@@ -101,7 +101,7 @@ export function FooterContact() {
           />
 
           <div>
-            <p>{contact.locations.join(" • ")}</p>
+            <p>{contact.locations.map((location) => t(location)).join(" • ")}</p>
 
             <p>{t(contact.country)}</p>
           </div>
