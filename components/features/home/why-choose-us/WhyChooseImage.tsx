@@ -3,8 +3,6 @@
 import { useTranslation } from "react-i18next";
 import Image from "next/image";
 
-import whyChooseUsImage from "@/assets/why-choose-us.png";
-
 export function WhyChooseImage() {
   const { t } = useTranslation();
   return (
@@ -22,7 +20,7 @@ export function WhyChooseImage() {
           "
         >
           <Image
-            src={whyChooseUsImage}
+            src="/images/gemini-professional-sofa-team.jpg"
             alt={t("whyChooseUs.imageAlt")}
             fill
             priority

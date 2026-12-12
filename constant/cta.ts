@@ -17,5 +17,5 @@ export const CTA_CONTENT = {
     "cta.locations.uae",
   ],
 
-  backgroundImage: "/images/moving-cta.jpg",
+  backgroundImage: "/images/gemini-movers-carrying-mattress.jpg",
 } as const;

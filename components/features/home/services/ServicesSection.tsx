@@ -37,6 +37,13 @@ export function ServicesSection() {
               description={t(`services.items.${service.key}.description`)}
               icon={service.icon}
               detailItems={service.key === "homeMoving" ? homeDetails : service.key === "officeRelocation" ? officeDetails : undefined}
+              image={
+                service.key === "homeMoving"
+                  ? "/images/gemini-movers-carrying-mattress.jpg"
+                  : service.key === "furnitureMoving"
+                    ? "/images/gemini-sofa-furniture-protection.jpg"
+                    : "/images/gemini-professional-sofa-team.jpg"
+              }
             />
           ))}
         </div>

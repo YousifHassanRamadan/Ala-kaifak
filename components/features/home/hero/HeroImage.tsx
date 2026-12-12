@@ -1,12 +1,11 @@
 import Image from "next/image";
-import moveImage from "@/assets/step-unloading.jpg";
 
 export function HeroImage() {
   return (
-    <div className="hero-photo absolute inset-0 -z-10 overflow-hidden" aria-hidden="true">
+    <div className="hero-photo absolute inset-0 -z-10 overflow-hidden">
       <Image
-        src={moveImage}
-        alt=""
+        src="/images/gemini-professional-sofa-team.jpg"
+        alt="Professional moving team carrying a sofa in a premium apartment"
         fill
         loading="eager"
         fetchPriority="high"

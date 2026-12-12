@@ -1,28 +1,22 @@
-import packingImage from "@/assets/step-packing.jpg";
-import loadingImage from "@/assets/step-loading.jpg";
-import transportationImage from "@/assets/step-transport.jpg";
-import unloadingImage from "@/assets/step-unloading.jpg";
-import assemblyImage from "@/assets/step-assembly.jpg";
-
 export const insideMoveItems = [
   {
     title: "insideMove.items.packing",
-    image: packingImage,
+    image: "/images/gemini-sofa-furniture-protection.jpg",
   },
   {
     title: "insideMove.items.loading",
-    image: loadingImage,
+    image: "/images/gemini-movers-carrying-mattress.jpg",
   },
   {
     title: "insideMove.items.transportation",
-    image: transportationImage,
+    image: "/images/gemini-appliance-moving.jpg",
   },
   {
     title: "insideMove.items.unloading",
-    image: unloadingImage,
+    image: "/images/gemini-professional-sofa-team.jpg",
   },
   {
     title: "insideMove.items.assembly",
-    image: assemblyImage,
+    image: "/images/gemini-fragile-packing.jpg",
   },
 ];

@@ -1,11 +1,11 @@
 "use client";
 
 import { useTranslation } from "react-i18next";
-import Image, { type StaticImageData } from "next/image";
+import Image from "next/image";
 
 interface GalleryItem {
   title: string;
-  image: StaticImageData;
+  image: string;
 }
 
 interface InsideMoveGalleryProps {

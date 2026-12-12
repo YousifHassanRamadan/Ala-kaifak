@@ -1,13 +1,11 @@
 import Image from "next/image";
 
-import backImage from "@/assets/cta-bg.png";
-
 export function CTABackground() {
   return (
     <div aria-hidden="true" className="absolute inset-0 -z-10">
       {/* Background Image */}
       <Image
-        src={backImage}
+        src="/images/gemini-movers-carrying-mattress.jpg"
         alt=""
         fill
         priority
