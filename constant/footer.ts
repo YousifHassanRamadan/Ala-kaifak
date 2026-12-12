@@ -54,14 +54,6 @@ export const FOOTER_CONTENT = {
   contact: {
     phones: [
       {
-        number: "+971 509 100 787",
-        href: "tel:+971509100787",
-      },
-      {
-        number: "+971 255 291 91",
-        href: "tel:+97125529191",
-      },
-      {
         number: "+971 508 199 942",
         href: "tel:+971508199942",
       },
@@ -70,7 +62,10 @@ export const FOOTER_CONTENT = {
     email: "info@alakaifakmover.com",
     emailHref: "mailto:info@alakaifakmover.com",
 
-    locations: ["footer.contact.locations.abuDhabi", "footer.contact.locations.dubai"],
+    locations: [
+      "footer.contact.locations.abuDhabi",
+      "footer.contact.locations.dubai",
+    ],
     country: "footer.contact.country",
   },
 
